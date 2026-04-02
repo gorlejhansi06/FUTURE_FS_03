@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lilac & Latte — Artisan Café</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&family=Playfair+Display:ital,wght@0,700;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+ 
+<!-- Custom Cursor -->
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+ 
+<!-- NAV -->
+<nav id="nav">
+  <div class="nav-logo">Lilac <span>&</span> Latte</div>
+  <ul class="nav-links">
+    <li><a href="#menu">Menu</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#specials">Specials</a></li>
+    <li><a href="#contact">Find Us</a></li>
+  </ul>
+  <a href="#menu" class="nav-cta">Order Now</a>
+</nav>
+ 
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-bg">
+    <div class="hero-blob hero-blob-1"></div>
+    <div class="hero-blob hero-blob-2"></div>
+    <div class="hero-blob hero-blob-3"></div>
+  </div>
+  <div class="hero-content">
+    <div class="hero-eyebrow">Artisan Café · Est. 2024</div>
+    <h1 class="hero-title">Where Every <em>Sip</em><br>Tells a Story</h1>
+    <p class="hero-desc">Handcrafted brews, artisan bakes &amp; a bloom of flavours — all wrapped in the warmth of Lilac &amp; Latte. Come as you are, leave as family.</p>
+    <div class="hero-btns">
+      <a href="#menu" class="btn-primary">Explore Menu</a>
+      <a href="#about" class="btn-ghost">Our Story →</a>
+    </div>
+  </div>
+  <div class="hero-visual">
+    <div class="hero-card-stack">
+      <div class="hero-card card-a"><div class="hero-card-bg"></div></div>
+      <div class="hero-card card-b"><div class="hero-card-bg"></div></div>
+      <div class="hero-card card-c">
+        <div class="hero-card-bg">
+          <div class="cafe-icon">☕</div>
+          <div class="card-title">Lilac &amp; Latte</div>
+          <div class="card-sub">Artisan Café</div>
+        </div>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num">50+</span><span class="stat-lbl">Menu Items</span></div>
+        <div class="stat"><span class="stat-num">4.9★</span><span class="stat-lbl">Rating</span></div>
+        <div class="stat"><span class="stat-num">2K+</span><span class="stat-lbl">Happy Guests</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<!-- MARQUEE -->
+<div class="marquee-section">
+  <div class="marquee-track">
+    <div class="marquee-item"><span class="marquee-dot"></span>Freshly Roasted Beans</div>
+    <div class="marquee-item"><span class="marquee-dot"></span>Artisan Bakery</div>
+    <div class="marquee-item"><span class="marquee-dot"></span>Plant-Based Options</div>
+    <div class="marquee-item"><span class="marquee-dot"></span>Live Music Weekends</div>
+    <div class="marquee-item"><span class="marquee-dot"></span>Free Wi-Fi</div>
+    <div class="marquee-item"><span class="marquee-dot"></span>Private Events</div>
+    <div class="marquee-item"><span class="marquee-dot"></span>Loyalty Rewards</div>
+    <div class="marquee-item"><span class="marquee-dot"></span>Freshly Roasted Beans</div>
+    <div class="marquee-item"><span class="marquee-dot"></span>Artisan Bakery</div>
+    <div class="marquee-item"><span class="marquee-dot"></span>Plant-Based Options</div>
+    <div class="marquee-item"><span class="marquee-dot"></span>Live Music Weekends</div>
+    <div class="marquee-item"><span class="marquee-dot"></span>Free Wi-Fi</div>
+    <div class="marquee-item"><span class="marquee-dot"></span>Private Events</div>
+    <div class="marquee-item"><span class="marquee-dot"></span>Loyalty Rewards</div>
+  </div>
+</div>
+ 
+<!-- MENU -->
+<section class="menu-section" id="menu">
+  <div class="menu-header">
+    <div class="section-eyebrow reveal">Our Offerings</div>
+    <h2 class="section-title reveal reveal-delay-1">Crafted with <em>Love &amp; Care</em></h2>
+  </div>
+  <div class="menu-tabs reveal">
+    <button class="tab-btn active" data-cat="all">All Items</button>
+    <button class="tab-btn" data-cat="coffee">☕ Coffee</button>
+    <button class="tab-btn" data-cat="tea">🍵 Tea &amp; More</button>
+    <button class="tab-btn" data-cat="food">🥐 Bites</button>
+    <button class="tab-btn" data-cat="dessert">🍰 Desserts</button>
+    <button class="tab-btn" data-cat="seasonal">🌸 Seasonal</button>
+  </div>
+  <div class="menu-grid" id="menuGrid"></div>
+</section>
+ 
+<!-- ABOUT -->
+<section class="about-section" id="about">
+  <div class="about-visual reveal">
+    <div class="about-img-wrap">
+      <div class="about-img-inner">🌸</div>
+    </div>
+    <div class="about-float-card">
+      <div class="about-float-title">✦ Award-Winning Café</div>
+      <div class="about-float-sub">Best New Café — Andhra 2025</div>
+    </div>
+  </div>
+  <div class="about-content">
+    <div class="section-eyebrow reveal">Our Story</div>
+    <h2 class="section-title reveal reveal-delay-1">Born from a <em>Passion</em><br>for Perfect Coffee</h2>
+    <p class="about-text reveal reveal-delay-2">Lilac &amp; Latte was born in 2024 from a simple dream — to create a space where great coffee meets even better conversation. We source our beans ethically from the finest estates across India and beyond, roast them in-house, and brew every cup with intention.</p>
+    <div class="about-features reveal reveal-delay-2">
+      <div class="feature-item">
+        <div class="feature-icon">🌱</div>
+        <div><div class="feature-name">Ethically Sourced</div><div class="feature-desc">Direct farm partnerships</div></div>
+      </div>
+      <div class="feature-item">
+        <div class="feature-icon">🔥</div>
+        <div><div class="feature-name">In-House Roasted</div><div class="feature-desc">Fresh every morning</div></div>
+      </div>
+      <div class="feature-item">
+        <div class="feature-icon">🌾</div>
+        <div><div class="feature-name">Organic Ingredients</div><div class="feature-desc">No preservatives, ever</div></div>
+      </div>
+      <div class="feature-item">
+        <div class="feature-icon">💜</div>
+        <div><div class="feature-name">Community First</div><div class="feature-desc">Local artists &amp; makers</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<!-- SPECIALS -->
+<section class="specials-section" id="specials">
+  <div class="specials-header">
+    <div class="section-eyebrow reveal">Chef's Picks</div>
+    <h2 class="section-title reveal reveal-delay-1">Today's <em>Specials</em></h2>
+  </div>
+  <div class="specials-grid">
+    <div class="special-card reveal">
+      <span class="special-emoji">🌸</span>
+      <div class="special-name">Lilac Latte</div>
+      <div class="special-desc">Our signature drink — butterfly pea cold brew layered with oat milk foam and a hint of vanilla</div>
+      <div class="special-price">₹320</div>
+      <div class="special-tag">Signature</div>
+    </div>
+    <div class="special-card reveal reveal-delay-1">
+      <span class="special-emoji">🍓</span>
+      <div class="special-name">Berry Bliss Bowl</div>
+      <div class="special-desc">Acai base with seasonal berries, granola, chia seeds &amp; a drizzle of wildflower honey</div>
+      <div class="special-price">₹280</div>
+      <div class="special-tag">Weekend Only</div>
+    </div>
+    <div class="special-card reveal reveal-delay-2">
+      <span class="special-emoji">🥂</span>
+      <div class="special-name">Lavender Mimosa</div>
+      <div class="special-desc">Sparkling lemonade infused with house-made lavender syrup, a celebration in every sip</div>
+      <div class="special-price">₹240</div>
+      <div class="special-tag">New Arrival</div>
+    </div>
+  </div>
+</section>
+ 
+<!-- TESTIMONIALS -->
+<section class="testimonials-section" id="testimonials">
+  <div class="testimonials-header">
+    <div class="section-eyebrow reveal">Kind Words</div>
+    <h2 class="section-title reveal reveal-delay-1">What Our Guests <em>Say</em></h2>
+  </div>
+  <div class="testimonials-track-wrap">
+    <div class="testimonials-track" id="testimonialsTrack">
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <div class="testimonial-text">"The Lilac Latte is unlike anything I've ever had. The butterfly pea colour-shift when you pour the milk is pure magic. I come back every week just for that."</div>
+        <div class="testimonial-author">
+          <div class="author-avatar">😊</div>
+          <div><div class="author-name">Priya Menon</div><div class="author-sub">Regular visitor · Vijayawada</div></div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <div class="testimonial-text">"The ambience is dreamy — soft lilac tones, warm lighting, and the most comforting smell of fresh coffee. It feels like a hug the moment you walk in."</div>
+        <div class="testimonial-author">
+          <div class="author-avatar">🌸</div>
+          <div><div class="author-name">Arjun Rao</div><div class="author-sub">Coffee enthusiast · Guntur</div></div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <div class="testimonial-text">"Best croissants I've had outside of a French bakery! The almond croissant with their rose cardamom latte is an unbeatable combo. Highly recommended!"</div>
+        <div class="testimonial-author">
+          <div class="author-avatar">☕</div>
+          <div><div class="author-name">Sneha Krishnan</div><div class="author-sub">Food blogger · Hyderabad</div></div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <div class="testimonial-text">"As a freelancer, I need a quiet place with good Wi-Fi. Lilac &amp; Latte delivers on all fronts — amazing oat milk cappuccino, great acoustics, and the staff are so warm!"</div>
+        <div class="testimonial-author">
+          <div class="author-avatar">💻</div>
+          <div><div class="author-name">Karthik Nair</div><div class="author-sub">Designer · Remote worker</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="testimonial-nav">
+    <button class="t-nav-btn" id="tPrev">←</button>
+    <button class="t-nav-btn" id="tNext">→</button>
+  </div>
+</section>
+ 
+<!-- HOURS & CONTACT -->
+<section class="contact-section" id="contact">
+  <div class="hours-card reveal">
+    <div class="card-heading">🕐 Opening Hours</div>
+    <div class="hours-row"><span class="hours-day">Monday – Friday</span><span class="hours-time">7:30 AM – 9:30 PM</span></div>
+    <div class="hours-row"><span class="hours-day">Saturday</span><span class="hours-time">8:00 AM – 10:30 PM</span></div>
+    <div class="hours-row"><span class="hours-day">Sunday</span><span class="hours-time">9:00 AM – 8:00 PM</span></div>
+    <div class="hours-row"><span class="hours-day">Public Holidays</span><span class="hours-time hours-closed">Closed</span></div>
+    <div class="hours-row hours-note"><span>Kitchen closes 30 min before closing time.</span></div>
+  </div>
+  <div class="contact-card reveal reveal-delay-1">
+    <div class="card-heading">📍 Find Us</div>
+    <div class="contact-item">
+      <div class="contact-icon">📍</div>
+      <div><div class="contact-label">Address</div><div class="contact-value">12, Lavender Lane, MG Road<br>Vijayawada, Andhra Pradesh – 520001</div></div>
+    </div>
+    <div class="contact-item">
+      <div class="contact-icon">📞</div>
+      <div><div class="contact-label">Phone</div><div class="contact-value">+91 99876 54321</div></div>
+    </div>
+    <div class="contact-item">
+      <div class="contact-icon">✉️</div>
+      <div><div class="contact-label">Email</div><div class="contact-value">hello@lilacandlatte.in</div></div>
+    </div>
+    <div class="contact-item">
+      <div class="contact-icon">🌐</div>
+      <div><div class="contact-label">Instagram</div><div class="contact-value">@lilacandlatte</div></div>
+    </div>
+  </div>
+</section>
+ 
+<!-- NEWSLETTER -->
+<section class="newsletter-section">
+  <h2 class="newsletter-title">Stay in the Loop ☕</h2>
+  <p class="newsletter-sub">Get seasonal menus, event invites &amp; exclusive offers right in your inbox.</p>
+  <div class="newsletter-form">
+    <input type="email" class="newsletter-input" placeholder="your@email.com" id="nlInput">
+    <button class="newsletter-btn" id="nlBtn">Subscribe</button>
+  </div>
+</section>
+ 
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">Lilac <span>&</span> Latte</div>
+  <div class="footer-tagline">Every cup crafted with love. Every moment, yours.</div>
+  <div class="footer-links">
+    <a href="#home">Home</a>
+    <a href="#menu">Menu</a>
+    <a href="#about">About</a>
+    <a href="#specials">Specials</a>
+    <a href="#contact">Contact</a>
+    <a href="#">Privacy Policy</a>
+  </div>
+  <div class="footer-copy">© 2024 Lilac &amp; Latte. All rights reserved. Made with 💜 in Andhra Pradesh.</div>
+</footer>
+ 
+<!-- CART TOAST -->
+<div class="cart-toast" id="cartToast">🛒 <span id="toastMsg">Added to order!</span></div>
+ 
+<!-- CART FAB -->
+<div class="cart-fab" id="cartFab">🛒<span class="cart-count" id="cartCount">0</span></div>
+ 
+<script src="script.js"></script>
+</body>
+</html>
